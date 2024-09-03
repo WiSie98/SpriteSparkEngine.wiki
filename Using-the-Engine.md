@@ -286,7 +286,7 @@ The input system in SpriteSparkEngine allows you to easily handle keyboard and m
 - **Mouse Button Actions**: Detect when a mouse button is pressed or released.
 - **Mouse Movement**: Track the current position of the mouse on the screen.
 
-## Checking for Key Presses and Releases
+### Checking for Key Presses and Releases
 
 You can check if a specific key is pressed or released using the `Input` class. The `Input` class provides static methods that can be called to check the state of keys.
 
@@ -357,7 +357,7 @@ The logging system supports the following log levels:
 - **Error**: Error events that might still allow the application to continue running.
 - **Critical**: Severe error events that will presumably lead the application to abort.
 
-## Logging Messages
+### Logging Messages
 
 Logging in SpriteSparkEngine is done using pre-defined macros that correspond to the different log levels. These macros make it easy to log messages from anywhere in your application or the engine.
 
